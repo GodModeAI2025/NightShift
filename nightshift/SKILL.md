@@ -1,6 +1,6 @@
 ---
 name: nightshift
-license: Apache-2.0
+license: MIT
 compatibility: "Requires Claude Code CLI (claude -p), bash, python3 >= 3.9, jq. Docker with Compose v2 for the default isolated run; sandbox-exec is the macOS option."
 description: "Generates a complete autonomous Claude Code setup as ZIP from a project path and task description. Includes a validated runbook with genre templates, security hooks, heartbeat watchdog, a container setup with an egress allowlist, a token budget with a hard stop, and a morning receipt. Use this skill whenever someone wants to run Claude Code autonomously, overnight, or unattended. Also use for headless Claude Code, dangerously-skip-permissions setup, autonomous agent runs, or batch project work. Trigger phrases: Nachtlauf, Nightshift, autonom arbeiten, über Nacht, YOLO mode einrichten, Claude absichern, Runbook erstellen."
 ---

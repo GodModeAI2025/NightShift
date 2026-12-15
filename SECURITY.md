@@ -63,4 +63,4 @@ All of the following is open in the current `main` and reproduces against the fi
 
 ## Before You Run It
 
-Run this in a VM or under a throwaway account whose credentials you can revoke, on a repository you have pushed somewhere else first. Apache-2.0, as-is, no warranty; see LICENSE and the disclaimer in README.md.
+Run this in a VM or under a throwaway account whose credentials you can revoke, on a repository you have pushed somewhere else first. MIT, as-is, no warranty; see LICENSE and the disclaimer in README.md.

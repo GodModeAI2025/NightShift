@@ -782,4 +782,4 @@ This project was created privately, to the best of the author's knowledge. Use a
 
 ## License
 
-Apache-2.0 — see [LICENSE](LICENSE)
+Private research and training project. Original contributions are available under the [MIT License](LICENSE).
